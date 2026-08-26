@@ -65,6 +65,10 @@ span {
     background-color: #0C1825;
     color: white;
     border-radius: 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
 }
 
 .sign {
@@ -188,4 +192,136 @@ span {
     position: absolute;
     bottom: -100px;
     left: 300px
+}
+
+/* Signup Page Styles */
+.signup-page {
+    background-color: #0C1825;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.signup-container {
+    width: 100%;
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.signup-logo {
+    margin-bottom: 24px;
+}
+
+.signup-logo img {
+    height: 40px;
+    filter: brightness(0) invert(1);
+}
+
+.signup-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 40px 32px;
+    width: 100%;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.signup-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.signup-header h2 {
+    color: #0C1825;
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.signup-header p {
+    color: #4C5E70;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #4C5E70;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 48px;
+    background-color: #F2F7F8;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    padding: 0 16px;
+    font-size: 14px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: #0C1825;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #0C1825;
+}
+
+.submit-btn {
+    width: 100%;
+    height: 52px;
+    background-color: #0C1825;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #1734CA;
+}
+
+.signup-footer {
+    text-align: center;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #E2E8F0;
+}
+
+.signup-footer p {
+    font-size: 14px;
+    color: #4C5E70;
+}
+
+.signup-footer a {
+    color: #1734CA;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.signup-footer a:hover {
+    text-decoration: underline;
 }

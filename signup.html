@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | PiggyVest</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+</head>
+<body class="signup-page">
+    <div class="signup-container">
+        <div class="signup-logo">
+            <a href="/index.html">
+                <img src="https://storage.googleapis.com/piggyvestwebsite/piggywebsite2020/logo_08e6965627/logo_08e6965627.svg" alt="PiggyVest Logo">
+            </a>
+        </div>
+        <div class="signup-card">
+            <div class="signup-header">
+                <h2>Create a Free Account</h2>
+                <p>Start saving & investing today with PiggyVest</p>
+            </div>
+            <form class="signup-form" onsubmit="event.preventDefault();">
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" placeholder="First Name Last Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Email Address" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Password" required>
+                </div>
+                <div class="form-group">
+                    <label for="referrer">Referrer Phone or Promo Code (Optional)</label>
+                    <input type="text" id="referrer" placeholder="Referrer Phone or Promo Code">
+                </div>
+                <div class="form-group">
+                    <label for="source">How Did You Hear About Us?</label>
+                    <select id="source" required>
+                        <option value="" disabled selected>Select Method</option>
+                        <option value="facebook">Facebook</option>
+                        <option value="twitter">Twitter / X</option>
+                        <option value="instagram">Instagram</option>
+                        <option value="friend">Friend / Family</option>
+                        <option value="google">Google Search</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">CREATE ACCOUNT</button>
+            </form>
+            <div class="signup-footer">
+                <p>Already have an account? <a href="/index.html">Log In</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
